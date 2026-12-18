@@ -1,3 +1,5 @@
+> **已并入 [devkit](https://github.com/JAKE1266/devkit)，请使用 devkit sub** — 本仓库保留为历史参考。
+
 # subtitle-toolkit
 
 [![CI](https://github.com/JAKE1266/subtitle-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/JAKE1266/subtitle-toolkit/actions/workflows/ci.yml)
